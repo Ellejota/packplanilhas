@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Planilha Profissional de Excel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; line-height: 1.6; background-color: #0f0c29; color: white; }
+    section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+    .hero { background: linear-gradient(135deg, #1f1c2c, #928DAB); text-align: center; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 20px; color: #00FFAB; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+    .hero img { width: 120px; margin-top: 20px; }
+
+    .cta-btn { background: #00FFAB; color: #000; padding: 15px 30px; border: none; border-radius: 8px; font-size: 1.1rem; cursor: pointer; transition: 0.3s; }
+    .cta-btn:hover { background: #00d18e; }
+
+    .benefits, .demo-imgs { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; text-align: center; }
+    .benefit { max-width: 250px; }
+    .benefit-icon { font-size: 40px; margin-bottom: 15px; color: #00FFAB; }
+
+    .testimonials blockquote { background: #1c1b2b; padding: 20px; border-left: 5px solid #00FFAB; border-radius: 8px; margin: 20px 0; }
+    .testimonials cite { display: block; margin-top: 10px; font-style: normal; font-weight: bold; color: #ccc; }
+
+    ul { list-style: none; padding-left: 0; }
+    ul li::before { content: '✔️'; margin-right: 10px; color: #00FFAB; }
+
+    .final-cta { background: #00FFAB; color: black; text-align: center; padding: 50px 20px; border-radius: 12px; }
+    .final-cta h2 { font-size: 2rem; margin-bottom: 15px; }
+    .final-cta p { margin-bottom: 25px; font-size: 1.2rem; }
+    .final-cta .cta-btn { background: black; color: #00FFAB; font-size: 1.2rem; }
+
+    @media (max-width: 768px) {
+      .benefits, .demo-imgs { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Transforme Seu Caos Financeiro em Controle Total com Esta Planilha de Excel Profissional</h1>
+    <p>Tenha domínio absoluto sobre suas finanças, vendas, ou estoque — sem precisar ser um expert em Excel.</p>
+    <button class="cta-btn" onclick="document.getElementById('compra').scrollIntoView({behavior: 'smooth'})">🔻 Quero a Planilha Agora</button>
+  </section>
+
+  <!-- Benefícios -->
+  <section class="benefits">
+    <div class="benefit">
+      <div class="benefit-icon">⏱</div>
+      <p>Economize horas com automações prontas</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">📊</div>
+      <p>Visualize tudo com dashboards intuitivos</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🧩</div>
+      <p>Personalizável para seu negócio</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">✅</div>
+      <p>Comece a usar em menos de 5 minutos</p>
+    </div>
+  </section>
+
+  <!-- Demonstração -->
+  <section>
+    <h2 style="text-align: center; margin-bottom: 20px;">Veja o Que Esperar da Sua Nova Planilha</h2>
+    <p style="text-align: center; margin-bottom: 40px;">Visual moderno, cálculos automáticos, gráficos dinâmicos e tudo pronto para usar.</p>
+    <div class="demo-imgs">
+      <div class="benefit">
+        <div class="benefit-icon">📈</div>
+        <p>Dashboard Intuitivo</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">📊</div>
+        <p>Gráficos Dinâmicos</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">🧾</div>
+        <p>Aba de Vendas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="testimonials">
+    <h2 style="text-align: center; margin-bottom: 30px;">Mais de 3.000 Pessoas Já Estão Dominando Seus Dados com Esta Planilha</h2>
+    <blockquote>
+      "Eu gastava horas tentando controlar meu estoque. Agora levo 10 minutos por semana. Sensacional!"
+      <cite>– Mariana Souza | Empreendedora</cite>
+    </blockquote>
+    <blockquote>
+      "Achei que fosse mais uma planilha qualquer, mas ela é quase um sistema! Salvou minha empresa."
+      <cite>– Diego Lima | Gerente de Vendas</cite>
+    </blockquote>
+  </section>
+
+  <!-- Sobre a Planilha -->
+  <section>
+    <h2 style="text-align: center; margin-bottom: 20px;">O Que Você Vai Receber</h2>
+    <ul style="max-width: 600px; margin: auto;">
+      <li>Controle financeiro completo com gráficos automáticos</li>
+      <li>Aba de vendas com projeções e KPIs</li>
+      <li>Controle de estoque ou produtos</li>
+      <li>Totalmente editável e sem macros</li>
+      <li>Compatível com Excel 2013 em diante</li>
+      <li>Instruções passo a passo para usar</li>
+    </ul>
+  </section>
+
+  <!-- Garantia e Prova Social -->
+  <section style="text-align: center;">
+    <h2>Garantia Incondicional de 7 Dias</h2>
+    <p>Se você não ficar satisfeito por qualquer motivo, seu dinheiro será 100% devolvido. Sem perguntas.</p>
+    <p style="margin-top: 20px;">✅ Mais de 3.000 downloads | ⭐ Nota média 4.9/5 entre usuários</p>
+  </section>
+
+  <!-- Oferta Final -->
+  <section class="final-cta" id="compra">
+    <h2>De R$97 Por Apenas R$17,90 – Por Tempo Limitado</h2>
+    <p>Invista hoje na organização que você merece. Menos que uma pizza para mudar sua gestão!</p>
+    <button class="cta-btn" onclick="window.location.href='https://pay.kiwify.com.br/bMiHEI8'">💾 Quero Comprar a Planilha Agora</button>
+    <p style="margin-top: 20px; font-size: 0.95rem;">✔️ Compra segura ✔️ Garantia de 7 dias ✔️ Entrega imediata por e-mail</p>
+  </section>
+
+</body>
+</html>
